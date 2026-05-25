@@ -18,10 +18,10 @@
 
 ## 🛠 技能專長 (Tech Stack)
 
-- **程式語言 (Languages):** JavaScript, TypeScript, Python, HTML/CSS
-- **前端開發 (Front-end):** React, Vue, Next.js
+- **程式語言 (Languages):** JavaScript, Python, HTML/CSS
+- **前端開發 (Front-end):** React, Next.js
 - **後端開發 (Back-end):** Node.js, FastAPI
-- **開發工具與資料庫 (Tools & DBs):** Git, MySQL, MongoDB
+- **開發工具與資料庫 (Tools & DBs):** Git, MySQL
 
 ---
 
